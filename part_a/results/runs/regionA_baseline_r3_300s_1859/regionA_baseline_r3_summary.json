@@ -1,0 +1,22 @@
+{
+  "status": "limit",
+  "objective_million_EUR": 54.949401085288606,
+  "best_bound": 51.1132504337803,
+  "relative_gap": 0.06981241971234775,
+  "energy_GWh": 70.086357,
+  "quota_GWh": 70,
+  "selected_vertices": 15,
+  "selected_edges": 14,
+  "selected_turbines": 9,
+  "is_tree": true,
+  "all_fixed_selected": true,
+  "independently_validated": true,
+  "tag": "regionA_baseline_r3",
+  "model": "quota_steiner.mod",
+  "repeat": 3,
+  "solve_seconds": 301.19653879999896,
+  "model_load_seconds": 0.02943299999969895,
+  "time_limit": 300,
+  "threads": null,
+  "solver_options": "mip:bestbound=1 mipgap=0.0001 outlev=1 timelim=300"
+}

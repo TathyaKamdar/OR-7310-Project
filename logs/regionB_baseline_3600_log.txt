@@ -1,0 +1,243 @@
+Python kernel: <home>\AppData\Local\Programs\Python\Python313\python.exe
+AMPL data: <project>\datasets\regionB\regionB.dat
+Solver options: mip:bestbound=1 mipgap=0.0001 outlev=1 timelim=3600
+Vertices: 1639
+Undirected edges: 1342341
+Model/data loading seconds: 2.77
+Gurobi 13.0.3:   mip:bestbound = 1
+
+  mip:gap = 0.0001
+
+Set parameter LogToConsole to value 1
+
+  tech:outlev = 1
+
+Set parameter TimeLimit to value 3600
+
+  lim:time = 3600
+
+
+
+AMPL MP initial flat model has 4028654 variables (0 integer, 1343972 binary);
+
+Objectives: 1 linear; 
+
+Constraints:  4015560 linear;
+
+
+
+AMPL MP final model has 4028654 variables (0 integer, 1343972 binary);
+
+Objectives: 1 linear; 
+
+Constraints:  4015560 linear;
+
+
+
+
+
+Set parameter InfUnbdInfo to value 1
+
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26300.2))
+
+
+
+CPU model: 12th Gen Intel(R) Core(TM) i5-1235U, instruction set [SSE2|AVX|AVX2]
+
+Thread count: 10 physical cores, 12 logical processors, using up to 12 threads
+
+
+
+Non-default parameters:
+
+TimeLimit  3600
+
+InfUnbdInfo  1
+
+
+
+Optimize a model with 4015560 rows, 4028654 columns and 16086842 nonzeros (Min)
+
+Model fingerprint: 0x940dbce5
+
+Model has 1342378 linear objective coefficients
+
+Variable types: 2684682 continuous, 1343972 integer (0 binary)
+
+Coefficient statistics:
+
+  Matrix range     [1e+00, 2e+03]
+
+  Objective range  [3e-02, 4e+01]
+
+  Bounds range     [1e+00, 1e+00]
+
+  RHS range        [1e+00, 3e+02]
+
+
+
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 11s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 16s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 21s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 25s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 30s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 35s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 40s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 45s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 50s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 55s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 60s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 65s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 70s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 75s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 80s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 85s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 90s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 95s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 100s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 105s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 110s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 115s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 120s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 125s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 130s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 135s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 140s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 145s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 150s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 155s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 160s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 165s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 170s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 175s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 180s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 185s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 190s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 195s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 200s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 205s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 210s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 215s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 220s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 225s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 231s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 235s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 240s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 245s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 255s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 257s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 261s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 292s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 295s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 300s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 307s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 310s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 315s)...
+
+Presolve removed 0 rows and 0 columns (presolve time = 330s)...
+
+Presolve time: 333.70s
+
+Presolved: 4015560 rows, 4028654 columns, 16086842 nonzeros
+
+Variable types: 2684682 continuous, 1343972 integer (1343972 binary)
+
+Found heuristic solution: objective 826.5615975
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+
+Showing barrier log only...
+
+
+
+Warning: Possible non-determinism after error
+
+
+
+
+
+Explored 0 nodes (0 simplex iterations) in 449.72 seconds (139.51 work units)
+
+Thread count was 1 (of 12 available processors)
+
+
+
+Solution count 0
+
+
+
+Solve interrupted (error code 10001)
+
+Best objective -, best bound -, gap -
+
+Gurobi 13.0.3: Call failed: 'GRBoptimize(model())' with code 10001,
+Gurobi message: Out of memory
+Status: failure
+Message: Gurobi 13.0.3: Call failed: 'GRBoptimize(model())' with code 10001,
+Gurobi message: Out of memory
+
+Solve seconds: 566.9
+Traceback (most recent call last):
+  File "<project>\run_model.py", line 74, in <module>
+    report = export_and_validate(ampl, BASE / "results", CASE)
+  File "<project>\project_helpers.py", line 14, in export_and_validate
+    raise ValueError('Solver did not return a usable solution; inspect solve_message.')
+ValueError: Solver did not return a usable solution; inspect solve_message.

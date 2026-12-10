@@ -1,0 +1,33 @@
+{
+  "status": "heuristic",
+  "objective_million_EUR": 54.94920619450376,
+  "best_bound": 54.94920619450376,
+  "relative_gap": 0.0,
+  "energy_GWh": 70.086357,
+  "quota_GWh": 70.0,
+  "selected_vertices": 14,
+  "selected_edges": 13,
+  "selected_turbines": 9,
+  "is_tree": true,
+  "all_fixed_selected": true,
+  "independently_validated": true,
+  "solve_seconds": 60.24,
+  "model_load_seconds": 0.0121,
+  "time_limit": 60.0,
+  "threads": null,
+  "solver_options": "n/a (heuristic)",
+  "method": "grasp",
+  "seed": 1,
+  "budget_seconds": 60.0,
+  "search_seconds": 60.03,
+  "polish_seconds": 0.21,
+  "junctions_used": 2,
+  "bound_source": "Gurobi proof: full quota_steiner.mod on the full regionA graph, 3600 s limit, solved in 1435.5 s, gap 0.0000% (results/regionA_base3600_summary.json)",
+  "machine": {
+    "cpu": "12th Gen Intel(R) Core(TM) i5-1235U (10 cores / 12 logical)",
+    "ram": "7.7 GB",
+    "os": "Windows 11 10.0.26300",
+    "python": "3.13.7",
+    "gurobi": "13.0.3 (used for our AMPL runs; the plans shipped here are heuristic and use no solver)"
+  }
+}

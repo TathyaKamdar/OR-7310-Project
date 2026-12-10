@@ -1,0 +1,72 @@
+﻿[15:08:05] START s3_regionA : python -X utf8 -u s3_visibility.py --region regionA --budget 57.147174 --seconds 20
+S3 regionA | budget C <= 57.147174 | k [0.5, 1.0, 2.0, 3.0, 5.0] | alphas [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0] | 20s each | seed 1 | machine M1 (12th Gen Intel(R) Core(TM) i5-1235U (12 logical), 7.7 GB, Windows 11, Python 3.13.7)
+  landscape: 10,731 h entries, 22 scenic turbines
+    k=0.5  alpha=0    C   59.350407 L_k   80.881011 L  112.881011 OVER budget
+    k=0.5  alpha=0.1  C   59.350407 L_k   80.881011 L  112.881011 OVER budget
+    k=0.5  alpha=0.2  C   59.350407 L_k   80.881011 L  112.881011 OVER budget
+    k=0.5  alpha=0.3  C   59.350407 L_k   80.881011 L  112.881011 OVER budget
+    k=0.5  alpha=0.4  C   59.350407 L_k   80.881011 L  112.881011 OVER budget
+    k=0.5  alpha=0.5  C   57.160722 L_k   82.561376 L  114.561376 OVER budget
+    k=0.5  alpha=0.6  C   57.137887 L_k   82.591261 L  114.591261 in budget
+    k=0.5  alpha=0.7  C   57.137887 L_k   82.591261 L  114.591261 in budget
+    k=0.5  alpha=0.8  C   57.137887 L_k   82.591261 L  114.591261 in budget
+    k=0.5  alpha=0.9  C   55.049502 L_k   98.926292 L  130.926292 in budget
+    k=0.5  alpha=1    C   54.949206 L_k  100.254229 L  132.254229 in budget
+  wrote results\s3_alpha_scan_regionA_k0p5.csv (11 rows)
+  wrote results\s3_visibility_regionA_k0p5.csv (1 rows)
+    k=1    alpha=0    C   59.956840 L_k  112.214367 L  112.214367 OVER budget
+    k=1    alpha=0.1  C   59.956840 L_k  112.214367 L  112.214367 OVER budget
+    k=1    alpha=0.2  C   59.956840 L_k  112.214367 L  112.214367 OVER budget
+    k=1    alpha=0.3  C   59.956840 L_k  112.214367 L  112.214367 OVER budget
+    k=1    alpha=0.4  C   59.956840 L_k  112.214367 L  112.214367 OVER budget
+    k=1    alpha=0.5  C   57.767154 L_k  113.894732 L  113.894732 OVER budget
+    k=1    alpha=0.6  C   57.137887 L_k  114.591261 L  114.591261 in budget
+    k=1    alpha=0.7  C   57.137887 L_k  114.591261 L  114.591261 in budget
+    k=1    alpha=0.8  C   57.137887 L_k  114.591261 L  114.591261 in budget
+    k=1    alpha=0.9  C   55.348949 L_k  126.988609 L  126.988609 in budget
+    k=1    alpha=1    C   54.949206 L_k  132.254229 L  132.254229 in budget
+  wrote results\s3_alpha_scan_regionA_k1.csv (11 rows)
+  wrote results\s3_visibility_regionA_k1.csv (1 rows)
+    k=2    alpha=0    C   59.956840 L_k  174.214367 L  112.214367 OVER budget
+    k=2    alpha=0.1  C   59.956840 L_k  174.214367 L  112.214367 OVER budget
+    k=2    alpha=0.2  C   59.956840 L_k  174.214367 L  112.214367 OVER budget
+    k=2    alpha=0.3  C   59.956840 L_k  174.214367 L  112.214367 OVER budget
+    k=2    alpha=0.4  C   59.956840 L_k  174.214367 L  112.214367 OVER budget
+    k=2    alpha=0.5  C   57.767154 L_k  175.894732 L  113.894732 OVER budget
+    k=2    alpha=0.6  C   57.744319 L_k  175.924616 L  113.924616 OVER budget
+    k=2    alpha=0.7  C   57.744319 L_k  175.924616 L  113.924616 OVER budget
+    k=2    alpha=0.8  C   57.744319 L_k  175.924616 L  113.924616 OVER budget
+    k=2    alpha=0.9  C   55.348949 L_k  185.988609 L  126.988609 in budget
+    k=2    alpha=1    C   54.949206 L_k  196.254229 L  132.254229 in budget
+  wrote results\s3_alpha_scan_regionA_k2.csv (11 rows)
+  wrote results\s3_visibility_regionA_k2.csv (1 rows)
+    k=3    alpha=0    C   59.956840 L_k  236.214367 L  112.214367 OVER budget
+    k=3    alpha=0.1  C   59.956840 L_k  236.214367 L  112.214367 OVER budget
+    k=3    alpha=0.2  C   59.956840 L_k  236.214367 L  112.214367 OVER budget
+    k=3    alpha=0.3  C   59.956840 L_k  236.214367 L  112.214367 OVER budget
+    k=3    alpha=0.4  C   59.956840 L_k  236.214367 L  112.214367 OVER budget
+    k=3    alpha=0.5  C   57.767154 L_k  237.894732 L  113.894732 OVER budget
+    k=3    alpha=0.6  C   57.744319 L_k  237.924616 L  113.924616 OVER budget
+    k=3    alpha=0.7  C   57.744319 L_k  237.924616 L  113.924616 OVER budget
+    k=3    alpha=0.8  C   55.348949 L_k  244.988609 L  126.988609 in budget
+    k=3    alpha=0.9  C   55.348949 L_k  244.988609 L  126.988609 in budget
+    k=3    alpha=1    C   54.949206 L_k  260.254229 L  132.254229 in budget
+  wrote results\s3_alpha_scan_regionA_k3.csv (11 rows)
+  wrote results\s3_visibility_regionA_k3.csv (1 rows)
+    k=5    alpha=0    C   59.956840 L_k  360.214367 L  112.214367 OVER budget
+    k=5    alpha=0.1  C   59.956840 L_k  360.214367 L  112.214367 OVER budget
+    k=5    alpha=0.2  C   59.956840 L_k  360.214367 L  112.214367 OVER budget
+    k=5    alpha=0.3  C   59.956840 L_k  360.214367 L  112.214367 OVER budget
+    k=5    alpha=0.4  C   59.956840 L_k  360.214367 L  112.214367 OVER budget
+    k=5    alpha=0.5  C   57.767154 L_k  361.894732 L  113.894732 OVER budget
+    k=5    alpha=0.6  C   55.408980 L_k  362.889988 L  126.889988 in budget
+    k=5    alpha=0.7  C   57.744319 L_k  361.924616 L  113.924616 OVER budget
+    k=5    alpha=0.8  C   55.348949 L_k  362.988609 L  126.988609 in budget
+    k=5    alpha=0.9  C   56.287313 L_k  371.983972 L  131.983972 in budget
+    k=5    alpha=1    C   54.949206 L_k  388.254229 L  132.254229 in budget
+  wrote results\s3_alpha_scan_regionA_k5.csv (11 rows)
+  wrote results\s3_visibility_regionA_k5.csv (1 rows)
+  wrote results\s3_visibility_regionA.csv (5 rows)
+  wrote results\s3_alpha_scan_regionA.csv (55 rows)
+  SANITY k=1: C 57.137887, L 114.591261 (known knee plan C 57.137887, L 114.591261)
+[15:26:53] OK s3_regionA

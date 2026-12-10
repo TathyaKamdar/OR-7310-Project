@@ -1,0 +1,144 @@
+Python kernel: <home>\AppData\Local\Programs\Python\Python313\python.exe
+AMPL data: <project>\datasets\regionB_k10\regionB_k10.dat
+Solver options: mip:bestbound=1 mipgap=0.0001 outlev=1 timelim=300
+Vertices: 1639
+Undirected edges: 8661
+Model/data loading seconds: 0.87
+Gurobi 13.0.3:   mip:bestbound = 1
+
+  mip:gap = 0.0001
+
+Set parameter LogToConsole to value 1
+
+  tech:outlev = 1
+
+Set parameter TimeLimit to value 300
+
+  lim:time = 300
+
+
+
+AMPL MP initial flat model has 27614 variables (0 integer, 10292 binary);
+
+Objectives: 1 linear; 
+
+Constraints:  27544 linear;
+
+
+
+AMPL MP final model has 27614 variables (0 integer, 10292 binary);
+
+Objectives: 1 linear; 
+
+Constraints:  27544 linear;
+
+
+
+
+
+Set parameter InfUnbdInfo to value 1
+
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26300.2))
+
+
+
+CPU model: 12th Gen Intel(R) Core(TM) i5-1235U, instruction set [SSE2|AVX|AVX2]
+
+Thread count: 10 physical cores, 12 logical processors, using up to 12 threads
+
+
+
+Non-default parameters:
+
+TimeLimit  300
+
+InfUnbdInfo  1
+
+
+
+Optimize a model with 27544 rows, 27614 columns and 108730 nonzeros (Min)
+
+Model fingerprint: 0x35ee5367
+
+Model has 8698 linear objective coefficients
+
+Variable types: 17322 continuous, 10292 integer (0 binary)
+
+Coefficient statistics:
+
+  Matrix range     [1e+00, 2e+03]
+
+  Objective range  [3e-02, 4e+00]
+
+  Bounds range     [1e+00, 1e+00]
+
+  RHS range        [1e+00, 3e+02]
+
+
+
+Presolve time: 0.41s
+
+Presolved: 27544 rows, 27614 columns, 108730 nonzeros
+
+Variable types: 17322 continuous, 10292 integer (10292 binary)
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+
+Showing primal log only...
+
+
+
+
+
+Root simplex log...
+
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+
+   18903    2.0755543e+02   0.000000e+00   9.884493e+01      5s
+
+   32531    2.0700100e+02   0.000000e+00   4.936091e+01     10s
+
+   50195    2.0682652e+02   0.000000e+00   2.746679e-02     15s
+
+   55386    2.0698634e+02   8.518564e+01   0.000000e+00     20s
+
+   62310    2.0699142e+02   3.754624e+01   0.000000e+00     25s
+
+   71214    2.0700714e+02   1.346832e+02   0.000000e+00     30s
+
+   75661    2.0701547e+02   5.472086e+02   0.000000e+00     35s
+
+   78071    2.0701949e+02   1.151262e+03   0.000000e+00     40s
+
+   80421    2.0702196e+02   3.125649e+03   0.000000e+00     45s
+
+   82331    2.0702316e+02   3.518201e+02   0.000000e+00     50s
+
+   84351    2.0702379e+02   5.089096e+01   0.000000e+00     55s
+
+   87091    2.0702260e+02   0.000000e+00   5.729883e+00     60s
+
+   88975    2.0702261e+02   0.000000e+00   0.000000e+00     64s
+
+Concurrent spin time: 7.49s (can be avoided by choosing Method=3)
+
+
+
+Solved with primal simplex
+
+
+
+Root relaxation: objective 2.070226e+02, 88975 iterations, 71.28 seconds (29.38 work units)
+
+
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+
+
+     0     0  207.02261    0 2118          -  207.02261      -     -   72s
+

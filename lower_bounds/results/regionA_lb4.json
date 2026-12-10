@@ -1,0 +1,25 @@
+{
+  "case": "regionA",
+  "bound": "LB4 (Steiner ratio 0.824)",
+  "certified_bound": 52.07131555414487,
+  "milp_bound": 49.27131555414487,
+  "milp_incumbent": 49.27131555414488,
+  "status": "solved",
+  "solver_seconds": 2.172,
+  "build_seconds": 0.531821000000491,
+  "planar_check_max_error": 8.526512829121202e-14,
+  "planar_check_seconds": 0.03366529999948398,
+  "selected": [
+    123,
+    126,
+    129,
+    130,
+    131,
+    133,
+    136,
+    137,
+    139
+  ],
+  "rho": 0.824,
+  "substation_charge": 2.8
+}

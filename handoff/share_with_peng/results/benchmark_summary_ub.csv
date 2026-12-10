@@ -1,0 +1,17 @@
+region,method,runs,passed,best,mean,worst,spread,mean_seconds,best_tag
+regionA,nn,1,1,58.176974,58.176974,58.176974,0.0,0.16,regionA_nn
+regionA,nn_ls,1,1,57.121814,57.121814,57.121814,0.0,0.18,regionA_nn_ls
+regionA,greedy,1,1,60.420557,60.420557,60.420557,0.0,0.36,regionA_greedy
+regionA,knapsack,1,1,54.960108,54.960108,54.960108,0.0,0.47,regionA_knapsack
+regionA,grasp,5,5,54.949206,54.949206,54.949206,0.0,60.22,regionA_grasp_s1
+regionA,sa,5,5,54.949206,54.949206,54.949206,0.0,60.21,regionA_sa_s1
+regionA,tabu,6,6,54.949206,55.558985,57.008911,2.059705,60.16,regionA_tabu_s4
+regionA,memetic,5,5,54.949206,54.949206,54.949206,0.0,60.21,regionA_memetic_s1
+regionB,nn,1,1,268.672681,268.672681,268.672681,0.0,6.25,regionB_nn
+regionB,nn_ls,1,1,260.014347,260.014347,260.014347,0.0,5.88,regionB_nn_ls
+regionB,greedy,1,1,261.022205,261.022205,261.022205,0.0,5.93,regionB_greedy
+regionB,knapsack,1,1,267.063096,267.063096,267.063096,0.0,5.32,regionB_knapsack
+regionB,grasp,5,5,260.014347,260.014347,260.014347,0.0,305.45,regionB_grasp_s1
+regionB,sa,5,5,260.014347,260.061031,260.247765,0.233418,305.73,regionB_sa_s1
+regionB,tabu,5,5,260.014347,260.201081,260.247765,0.233418,306.07,regionB_tabu_s1
+regionB,memetic,5,5,260.014347,260.014347,260.014347,0.0,305.49,regionB_memetic_s1

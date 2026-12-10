@@ -1,0 +1,94 @@
+{
+  "case": "regionA",
+  "read_seconds": 0.007657299982383847,
+  "time_limit": null,
+  "threads": null,
+  "solver_options": "mip:bestbound=1 mipgap=0",
+  "LB1_LP": 33.94158585043347,
+  "LB2_LP": 39.44544835776165,
+  "L_best": 46.66700258029042,
+  "bounds": [
+    {
+      "status": "solved",
+      "incumbent": 34.83627378671,
+      "certified_bound": 34.83627378671,
+      "build_seconds": 0.10538199986331165,
+      "solve_call_seconds": 0.3243235000409186,
+      "solver_seconds": 0.125,
+      "selected": [
+        129,
+        130,
+        136,
+        137,
+        138,
+        139,
+        143,
+        144
+      ],
+      "bound": "LB1",
+      "preprocessing_seconds": 0.0
+    },
+    {
+      "status": "solved",
+      "incumbent": 39.81556628494917,
+      "certified_bound": 39.81556628494917,
+      "build_seconds": 0.08650660002604127,
+      "solve_call_seconds": 0.31177929998375475,
+      "solver_seconds": 0.109,
+      "selected": [
+        126,
+        129,
+        130,
+        133,
+        137,
+        138,
+        139,
+        144
+      ],
+      "bound": "LB2",
+      "preprocessing_seconds": 0.006772499997168779
+    },
+    {
+      "status": "solved",
+      "incumbent": 46.15408351670259,
+      "certified_bound": 46.15408351670258,
+      "build_seconds": 0.09933599992655218,
+      "solve_call_seconds": 0.7330308000091463,
+      "solver_seconds": 0.547,
+      "selected": [
+        129,
+        130,
+        131,
+        133,
+        136,
+        139,
+        143,
+        144,
+        145
+      ],
+      "bound": "LB3 (alpha=1/2)",
+      "preprocessing_seconds": 0.008992299903184175
+    },
+    {
+      "status": "solved",
+      "incumbent": 46.66700258029044,
+      "certified_bound": 46.66700258029042,
+      "build_seconds": 0.0875336998142302,
+      "solve_call_seconds": 0.8579849998932332,
+      "solver_seconds": 0.656,
+      "selected": [
+        129,
+        130,
+        131,
+        133,
+        136,
+        139,
+        143,
+        144,
+        145
+      ],
+      "bound": "LB3 (alpha=23/44)",
+      "preprocessing_seconds": 0.008992299903184175
+    }
+  ]
+}

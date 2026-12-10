@@ -1,0 +1,9 @@
+region,method,tag,final_cost,turbines,junctions_bench,junctions_drawn,added_vs_grasp,dropped_vs_grasp
+regionB,nn,regionB_nn,268.672681,47,10,10,4,3
+regionB,greedy,regionB_greedy,261.022205,45,10,10,2,3
+regionB,sa,regionB_sa_s1,260.014347,46,9,9,0,0
+regionB,grasp,regionB_grasp_s1,260.014347,46,9,9,0,0
+regionA,nn,regionA_nn,58.176974,10,0,0,4,3
+regionA,greedy,regionA_greedy,60.420557,10,0,0,3,2
+regionA,nn_ls,regionA_nn_ls,57.121814,10,0,0,5,4
+regionA,grasp,regionA_grasp_s1,54.949206,9,2,2,0,0

@@ -1,0 +1,10 @@
+SA logged run | regionA | 60s | seed 1 | machine M1 (12th Gen Intel(R) Core(TM) i5-1235U (12 logical), 7.7 GB, Windows 11, Python 3.13.7)
+  wrote data/sa_log_regionA.csv (2284 rows)
+  wrote data\sa_run_regionA.json
+  terminals-only 55.125824 -> after polish 54.949206 (9 turbines, 2 junctions)
+  check PASS / full data PASS
+SA logged run | regionB | 120s | seed 1 | machine M1 (12th Gen Intel(R) Core(TM) i5-1235U (12 logical), 7.7 GB, Windows 11, Python 3.13.7)
+  wrote data/sa_log_regionB.csv (2063 rows)
+  wrote data\sa_run_regionB.json
+  terminals-only 261.655090 -> after polish 260.014347 (46 turbines, 9 junctions)
+  check PASS / full data PASS

@@ -1,0 +1,2 @@
+region,method,seed,budget_s,search_s,polish_s,terminals_only_cost,final_cost,turbines,junctions,energy_GWh,check,tag
+regionA,grasp,99,5.0,5.1,0.45,55.125824,54.949206,9,2,70.086,PASS,regionA_grasp_s99

@@ -1,0 +1,7 @@
+region,k,alpha,cost_million_EUR,L_k,L_true,within_budget,turbines,junctions,check,machine
+regionB,0.5,0.0,275.459275,510.78646,690.28646,no,47,8,PASS,M1
+regionB,0.5,0.2,272.778454,510.945839,690.445839,no,47,8,PASS,M1
+regionB,0.5,0.4,263.046794,514.367284,692.867284,yes,46,6,PASS,M1
+regionB,0.5,0.6,260.37513,520.09589,698.59589,yes,46,8,PASS,M1
+regionB,0.5,0.8,260.274095,520.220297,698.720297,yes,46,7,PASS,M1
+regionB,0.5,1.0,260.014347,520.033766,699.033766,yes,46,9,PASS,M1

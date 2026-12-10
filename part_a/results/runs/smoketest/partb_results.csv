@@ -1,0 +1,2 @@
+region,alpha,seed,budget_s,C,L,objective,energy_GWh,turbines,junctions,points,cables,search_s,polish_s,check,tag
+regionA,1.0,1,10.0,54.949206,132.254229,54.949206,70.086,9,2,14,13,10.02,0.21,PASS,regionA_pb_a10_s1

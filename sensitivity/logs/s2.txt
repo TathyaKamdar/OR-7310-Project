@@ -1,0 +1,17 @@
+﻿[14:00:02] START s2_base : python -X utf8 -u s2_fragility.py
+S2 fragility | machine M1 (12th Gen Intel(R) Core(TM) i5-1235U (12 logical), 7.7 GB, Windows 11, Python 3.13.7)
+  wrote results\s2_fragility.csv (12 rows)
+  12 fragility rows, 0 Monte Carlo rows
+[14:00:19] OK s2_base
+[15:26:54] START s2_full : python -X utf8 -u s2_fragility.py --full --mc
+S2 fragility | machine M1 (12th Gen Intel(R) Core(TM) i5-1235U (12 logical), 7.7 GB, Windows 11, Python 3.13.7)
+  wrote results\s2_fragility.csv (60 rows)
+  wrote results\s2_random_yield.csv (20 rows)
+  wrote results\s2_random_yield_assumption.json
+  60 fragility rows, 20 Monte Carlo rows
+[15:27:09] OK s2_full
+[18:14:18] START s2_base : python -X utf8 -u s2_fragility.py
+S2 fragility | machine M1 (12th Gen Intel(R) Core(TM) i5-1235U (12 logical), 7.7 GB, Windows 11, Python 3.13.7)
+  wrote results\s2_fragility.csv (12 rows)
+  12 fragility rows, 0 Monte Carlo rows
+[18:14:34] OK s2_base

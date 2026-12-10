@@ -1,0 +1,12 @@
+﻿launched wrapper pid 19708 at 17:16:45
+17:16:47 mem_used=90.4% freeMB=755 highStreak=0
+17:17:48 mem_used=94.7% freeMB=414 highStreak=0
+17:18:49 mem_used=86.3% freeMB=1,079 highStreak=0
+17:19:50 mem_used=91.0% freeMB=706 highStreak=0
+17:20:50 mem_used=90.3% freeMB=765 highStreak=0
+17:21:50 mem_used=87.1% freeMB=1,017 highStreak=0
+17:22:52 mem_used=99.7% freeMB=23 highStreak=1
+17:23:54 mem_used=96.7% freeMB=262 highStreak=2
+17:24:54 mem_used=100.0% freeMB=4 highStreak=3
+17:25:56 mem_used=99.0% freeMB=82 highStreak=4
+wrapper exited at 17:26:56

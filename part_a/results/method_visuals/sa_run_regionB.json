@@ -1,0 +1,21 @@
+{
+  "note": "illustrative logged run; not part of the benchmark tables",
+  "region": "regionB",
+  "seed": 1,
+  "budget_s": 120.0,
+  "search_seconds": 120.09,
+  "polish_seconds": 16.72,
+  "evaluated_proposals": 103150,
+  "log_every_evaluated": 50,
+  "terminals_only_cost": 261.65509,
+  "final_cost_after_polish": 260.014347,
+  "turbines": 46,
+  "junctions": 9,
+  "points": 63,
+  "cables": 62,
+  "energy_GWh": 301.0353,
+  "check": "PASS",
+  "full_data_check": "PASS",
+  "machine": "M1",
+  "machine_detail": "M1 (12th Gen Intel(R) Core(TM) i5-1235U (12 logical), 7.7 GB, Windows 11, Python 3.13.7)"
+}

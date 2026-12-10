@@ -1,0 +1,279 @@
+Python kernel: <home>\AppData\Local\Programs\Python\Python313\python.exe
+AMPL data: <project>\datasets\regionA\regionA.dat
+Solver options: mip:bestbound=1 mipgap=0.0001 outlev=1 timelim=300
+Vertices: 147
+Undirected edges: 10731
+Model/data loading seconds: 1.0
+Gurobi 13.0.3:   mip:bestbound = 1
+
+  mip:gap = 0.0001
+
+Set parameter LogToConsole to value 1
+
+  tech:outlev = 1
+
+Set parameter TimeLimit to value 300
+
+  lim:time = 300
+
+
+
+AMPL MP initial flat model has 32337 variables (0 integer, 10875 binary);
+
+Objectives: 1 linear; 
+
+Constraints:  31904 linear;
+
+
+
+AMPL MP final model has 32337 variables (0 integer, 10875 binary);
+
+Objectives: 1 linear; 
+
+Constraints:  31904 linear;
+
+
+
+
+
+Set parameter InfUnbdInfo to value 1
+
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26300.2))
+
+
+
+CPU model: 12th Gen Intel(R) Core(TM) i5-1235U, instruction set [SSE2|AVX|AVX2]
+
+Thread count: 10 physical cores, 12 logical processors, using up to 12 threads
+
+
+
+Non-default parameters:
+
+TimeLimit  300
+
+InfUnbdInfo  1
+
+
+
+Optimize a model with 31904 rows, 32337 columns and 128350 nonzeros (Min)
+
+Model fingerprint: 0x2a976813
+
+Model has 10750 linear objective coefficients
+
+Variable types: 21462 continuous, 10875 integer (0 binary)
+
+Coefficient statistics:
+
+  Matrix range     [1e+00, 1e+02]
+
+  Objective range  [3e-01, 3e+01]
+
+  Bounds range     [1e+00, 1e+00]
+
+  RHS range        [1e+00, 7e+01]
+
+
+
+Presolve time: 0.76s
+
+Presolved: 31904 rows, 32337 columns, 128350 nonzeros
+
+Variable types: 21462 continuous, 10875 integer (10875 binary)
+
+Found heuristic solution: objective 95.8388064
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+
+Showing primal log only...
+
+
+
+
+
+Root simplex log...
+
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+
+   13597    4.1539078e+01   0.000000e+00   2.802226e+02      5s
+
+   18883    4.1601772e+01   7.095807e+00   0.000000e+00     10s
+
+   21483    4.1610186e+01   7.244236e+00   0.000000e+00     15s
+
+   23717    4.1623493e+01   4.402232e+00   0.000000e+00     20s
+
+   25834    4.1628208e+01   1.774825e+00   0.000000e+00     25s
+
+   27784    4.1630293e+01   6.640777e+00   0.000000e+00     30s
+
+   29344    4.1630843e+01   2.244286e+00   0.000000e+00     35s
+
+   31071    4.1639972e+01   2.299061e+00   0.000000e+00     40s
+
+   33075    4.1655295e+01   1.075547e+01   0.000000e+00     45s
+
+   36252    4.1672053e+01   3.800899e+00   0.000000e+00     50s
+
+Concurrent spin time: 0.00s
+
+
+
+Solved with dual simplex
+
+
+
+Root simplex log...
+
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+
+   26967    4.1682201e+01   0.000000e+00   0.000000e+00     51s
+
+
+
+Root relaxation: objective 4.168220e+01, 26967 iterations, 50.35 seconds (16.70 work units)
+
+
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+
+
+     0     0   41.68220    0  144   95.83881   41.68220  56.5%     -   51s
+
+H    0     0                      59.5953846   41.68220  30.1%     -   52s
+
+H    0     0                      59.2751031   41.68220  29.7%     -   52s
+
+H    0     0                      57.9161314   41.68220  28.0%     -   52s
+
+H    0     0                      56.0317345   41.68220  25.6%     -   52s
+
+H    0     0                      55.3997632   41.68220  24.8%     -   56s
+
+H    0     0                      55.2996641   41.68220  24.6%     -   85s
+
+H    0     0                      55.2801874   41.68220  24.6%     -   93s
+
+     0     0   43.67439    0  165   55.28019   43.67439  21.0%     -  162s
+
+H    0     0                      55.2594862   43.88832  20.6%     -  232s
+
+H    0     0                      54.9494028   43.88832  20.1%     -  238s
+
+     0     0   43.88832    0  166   54.94940   43.88832  20.1%     -  238s
+
+     0     0   43.88832    0  166   54.94940   43.88832  20.1%     -  238s
+
+     0     0   44.58394    0  154   54.94940   44.58394  18.9%     -  243s
+
+     0     0   44.65619    0  137   54.94940   44.65619  18.7%     -  252s
+
+     0     0   44.69786    0  155   54.94940   44.69786  18.7%     -  253s
+
+     0     0   44.71672    0  145   54.94940   44.71672  18.6%     -  254s
+
+     0     0   44.72495    0  138   54.94940   44.72495  18.6%     -  254s
+
+     0     0   44.72495    0  138   54.94940   44.72495  18.6%     -  255s
+
+     0     0   46.23938    0  137   54.94940   46.23938  15.9%     -  264s
+
+     0     0   47.25333    0  131   54.94940   47.25333  14.0%     -  280s
+
+     0     0   47.39321    0  128   54.94940   47.39321  13.8%     -  285s
+
+     0     0   47.40791    0  122   54.94940   47.40791  13.7%     -  286s
+
+     0     0   47.45243    0  122   54.94940   47.45243  13.6%     -  287s
+
+     0     0   47.45405    0  122   54.94940   47.45405  13.6%     -  288s
+
+     0     0   47.46424    0  120   54.94940   47.46424  13.6%     -  290s
+
+     0     0   47.48154    0  119   54.94940   47.48154  13.6%     -  290s
+
+     0     0   47.48154    0  119   54.94940   47.48154  13.6%     -  291s
+
+
+
+Cutting planes:
+
+  Cover: 7
+
+  MIR: 20
+
+  Flow cover: 14
+
+  Zero half: 2
+
+  Network: 2
+
+  RLT: 10
+
+
+
+Explored 1 nodes (33341 simplex iterations) in 301.50 seconds (41.46 work units)
+
+Thread count was 12 (of 12 available processors)
+
+
+
+Solution count 10: 54.9494 55.2595 55.2802 ... 95.8388
+
+
+
+Time limit reached
+
+Best objective 5.494940282092e+01, best bound 4.748154442897e+01, gap 13.5904%
+
+Gurobi 13.0.3: time limit, feasible solution; objective 54.94940282
+33341 simplex iterations
+1 branching node
+absmipgap=7.46786, relmipgap=0.135904
+
+suffix bestbound OUT;
+Status: limit
+Message: Gurobi 13.0.3: time limit, feasible solution; objective 54.94940282
+33341 simplex iterations
+1 branching node
+absmipgap=7.46786, relmipgap=0.135904
+
+Solve seconds: 302.74
+status                                                                 limit
+objective_million_EUR                                              54.949403
+best_bound                                                         47.481544
+relative_gap                                                        0.135904
+energy_GWh                                                         70.086357
+quota_GWh                                                                 70
+selected_vertices                                                         15
+selected_edges                                                            14
+selected_turbines                                                          9
+is_tree                                                                 True
+all_fixed_selected                                                      True
+independently_validated                                                 True
+solve_seconds                                                     302.743772
+model_load_seconds                                                  0.995598
+time_limit                                                               300
+threads                                                                 None
+solver_options             mip:bestbound=1 mipgap=0.0001 outlev=1 timelim...
+dtype: object
+     u    v  cost_million_EUR
+0   58  133          1.462352
+1   58  137          1.479408
+2   76   82          1.838075
+3   76  129          1.125094
+4   76  130          0.408608
+5   82  126          0.897147
+6   82  146          3.575771
+7  123  126          1.527832
+8  130  131          0.758720
+9  133  131          0.712752
+Supplied Part B data: <project>\datasets\regionA\regionA_landscape.dat

@@ -1,0 +1,301 @@
+Python kernel: <home>\AppData\Local\Programs\Python\Python313\python.exe
+AMPL data: <project>\datasets\regionA_term\regionA_term.dat
+Solver options: mip:bestbound=1 mipgap=0.0001 outlev=1 timelim=300
+Vertices: 25
+Undirected edges: 300
+Model/data loading seconds: 0.52
+Gurobi 13.0.3:   mip:bestbound = 1
+
+  mip:gap = 0.0001
+
+Set parameter LogToConsole to value 1
+
+  tech:outlev = 1
+
+Set parameter TimeLimit to value 300
+
+  lim:time = 300
+
+
+
+AMPL MP initial flat model has 922 variables (0 integer, 322 binary);
+
+Objectives: 1 linear; 
+
+Constraints:  855 linear;
+
+
+
+AMPL MP final model has 922 variables (0 integer, 322 binary);
+
+Objectives: 1 linear; 
+
+Constraints:  855 linear;
+
+
+
+
+
+Set parameter InfUnbdInfo to value 1
+
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26300.2))
+
+
+
+CPU model: 12th Gen Intel(R) Core(TM) i5-1235U, instruction set [SSE2|AVX|AVX2]
+
+Thread count: 10 physical cores, 12 logical processors, using up to 12 threads
+
+
+
+Non-default parameters:
+
+TimeLimit  300
+
+InfUnbdInfo  1
+
+
+
+Optimize a model with 855 rows, 922 columns and 3544 nonzeros (Min)
+
+Model fingerprint: 0xfdddf718
+
+Model has 319 linear objective coefficients
+
+Variable types: 600 continuous, 322 integer (0 binary)
+
+Coefficient statistics:
+
+  Matrix range     [1e+00, 2e+01]
+
+  Objective range  [7e-01, 2e+01]
+
+  Bounds range     [1e+00, 1e+00]
+
+  RHS range        [1e+00, 7e+01]
+
+
+
+Presolve time: 0.00s
+
+Presolved: 855 rows, 922 columns, 3544 nonzeros
+
+Variable types: 600 continuous, 322 integer (322 binary)
+
+Found heuristic solution: objective 95.8388064
+
+
+
+Root relaxation: objective 4.402180e+01, 770 iterations, 0.02 seconds (0.02 work units)
+
+
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+
+
+     0     0   44.02180    0   27   95.83881   44.02180  54.1%     -    0s
+
+H    0     0                      74.1713643   44.02180  40.6%     -    0s
+
+H    0     0                      70.2421100   44.02180  37.3%     -    0s
+
+H    0     0                      61.1873139   44.02180  28.1%     -    0s
+
+H    0     0                      60.6183305   44.02180  27.4%     -    0s
+
+     0     0   49.43633    0   36   60.61833   49.43633  18.4%     -    0s
+
+H    0     0                      60.3848495   49.47017  18.1%     -    0s
+
+H    0     0                      58.1318883   49.47017  14.9%     -    0s
+
+H    0     0                      57.8804957   49.47017  14.5%     -    0s
+
+H    0     0                      57.8302838   49.47017  14.5%     -    0s
+
+H    0     0                      57.7263871   49.47017  14.3%     -    0s
+
+     0     0   50.07271    0   36   57.72639   50.07271  13.3%     -    0s
+
+     0     0   50.86940    0   32   57.72639   50.86940  11.9%     -    0s
+
+     0     0   51.21307    0   34   57.72639   51.21307  11.3%     -    0s
+
+     0     0   51.23522    0   35   57.72639   51.23522  11.2%     -    0s
+
+     0     0   51.23522    0   35   57.72639   51.23522  11.2%     -    0s
+
+     0     0   51.31565    0   39   57.72639   51.31565  11.1%     -    0s
+
+     0     0   51.42538    0   40   57.72639   51.42538  10.9%     -    0s
+
+     0     0   51.49518    0   44   57.72639   51.49518  10.8%     -    0s
+
+     0     0   51.53351    0   34   57.72639   51.53351  10.7%     -    0s
+
+     0     0   51.53998    0   36   57.72639   51.53998  10.7%     -    0s
+
+     0     0   52.01878    0   45   57.72639   52.01878  9.89%     -    0s
+
+     0     0   52.08281    0   37   57.72639   52.08281  9.78%     -    0s
+
+     0     0   52.11345    0   40   57.72639   52.11345  9.72%     -    0s
+
+     0     0   52.14445    0   37   57.72639   52.14445  9.67%     -    0s
+
+     0     0   52.15064    0   40   57.72639   52.15064  9.66%     -    0s
+
+     0     0   52.15622    0   39   57.72639   52.15622  9.65%     -    0s
+
+     0     0   52.15790    0   41   57.72639   52.15790  9.65%     -    0s
+
+     0     0   52.19313    0   43   57.72639   52.19313  9.59%     -    0s
+
+H    0     0                      57.6859466   52.19775  9.51%     -    0s
+
+H    0     0                      57.1769237   52.19775  8.71%     -    0s
+
+     0     0   52.20997    0   37   57.17692   52.20997  8.69%     -    0s
+
+     0     0   52.20997    0   37   57.17692   52.20997  8.69%     -    0s
+
+     0     0   52.27828    0   41   57.17692   52.27828  8.57%     -    0s
+
+     0     0   52.27828    0   27   57.17692   52.27828  8.57%     -    1s
+
+     0     0   52.27828    0   18   57.17692   52.27828  8.57%     -    1s
+
+H    0     0                      57.1378866   52.27828  8.51%     -    1s
+
+     0     0   52.27828    0   31   57.13789   52.27828  8.51%     -    1s
+
+     0     0   52.27828    0   33   57.13789   52.27828  8.51%     -    1s
+
+     0     0   52.27828    0   32   57.13789   52.27828  8.51%     -    1s
+
+     0     0   52.27828    0   36   57.13789   52.27828  8.51%     -    1s
+
+     0     0   52.27828    0   41   57.13789   52.27828  8.51%     -    1s
+
+     0     0   52.27828    0   41   57.13789   52.27828  8.51%     -    1s
+
+     0     0   52.33584    0   36   57.13789   52.33584  8.40%     -    1s
+
+     0     0   52.34350    0   36   57.13789   52.34350  8.39%     -    1s
+
+     0     0   52.34757    0   35   57.13789   52.34757  8.38%     -    1s
+
+     0     0   52.41815    0   40   57.13789   52.41815  8.26%     -    1s
+
+     0     0   52.44347    0   39   57.13789   52.44347  8.22%     -    1s
+
+     0     0   52.49157    0   35   57.13789   52.49157  8.13%     -    1s
+
+     0     0   52.49617    0   35   57.13789   52.49617  8.12%     -    1s
+
+     0     0   52.50194    0   41   57.13789   52.50194  8.11%     -    1s
+
+     0     0   52.51957    0   41   57.13789   52.51957  8.08%     -    1s
+
+H    0     0                      57.0705406   52.53199  7.95%     -    1s
+
+     0     2   52.53199    0   41   57.07054   52.53199  7.95%     -    1s
+
+H   92    96                      57.0158942   53.03941  6.97%  57.9    1s
+
+  3208  1538   55.01626   18   42   57.01589   53.85146  5.55%  23.7    5s
+
+  4304  1883   53.85146   23    9   57.01589   53.85146  5.55%  26.1   10s
+
+* 4898  1718              36      56.0256100   53.88778  3.82%  25.8   10s
+
+* 5759  1287              44      55.3489491   54.14352  2.18%  25.2   10s
+
+* 6669   867              34      55.1258236   54.36006  1.39%  24.3   11s
+
+
+
+Cutting planes:
+
+  Lift-and-project: 29
+
+  Cover: 33
+
+  MIR: 33
+
+  StrongCG: 3
+
+  Flow cover: 51
+
+  GUB cover: 2
+
+  Inf proof: 5
+
+  Zero half: 4
+
+  Network: 6
+
+  RLT: 1
+
+  Relax-and-lift: 1
+
+
+
+Explored 8703 nodes (198363 simplex iterations) in 12.49 seconds (2.88 work units)
+
+Thread count was 12 (of 12 available processors)
+
+
+
+Solution count 10: 55.1258 55.3489 56.0256 ... 57.8303
+
+
+
+Optimal solution found (tolerance 1.00e-04)
+
+Best objective 5.512582355231e+01, best bound 5.512582355231e+01, gap 0.0000%
+
+Gurobi 13.0.3: optimal solution; objective 55.12582355
+198363 simplex iterations
+8703 branching nodes
+
+suffix bestbound OUT;
+Status: solved
+Message: Gurobi 13.0.3: optimal solution; objective 55.12582355
+198363 simplex iterations
+8703 branching nodes
+
+Solve seconds: 12.63
+status                                                                solved
+objective_million_EUR                                              55.125824
+best_bound                                                         55.125824
+relative_gap                                                             0.0
+energy_GWh                                                         70.086357
+quota_GWh                                                                 70
+selected_vertices                                                         12
+selected_edges                                                            11
+selected_turbines                                                          9
+is_tree                                                                 True
+all_fixed_selected                                                      True
+independently_validated                                                 True
+solve_seconds                                                        12.6308
+model_load_seconds                                                  0.523533
+time_limit                                                               300
+threads                                                                 None
+solver_options             mip:bestbound=1 mipgap=0.0001 outlev=1 timelim...
+dtype: object
+     u    v  cost_million_EUR
+0  123  126          1.527832
+1  126  130          2.826753
+2  129  130          1.395633
+3  130  131          0.758720
+4  133  131          0.712752
+5  133  137          2.941564
+6  136  137          1.015865
+7  136  139          0.924393
+8  145  147          0.000000
+9  146  126          3.798928
+Supplied Part B data: <project>\datasets\regionA_term\regionA_term_landscape.dat

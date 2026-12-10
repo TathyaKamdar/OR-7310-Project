@@ -1,0 +1,20 @@
+{
+  "case": "regionB_pb_a00_s1_pbpolish",
+  "alpha": 0.0,
+  "status": "limit",
+  "objective": 690.2864601705556,
+  "C": 275.4592751180762,
+  "L": 690.2864601705556,
+  "small_model_bound": 460.3626700032167,
+  "small_model_gap": 0.3330846010082966,
+  "energy_GWh": 300.335406,
+  "turbines": 47,
+  "points": 63,
+  "cables": 62,
+  "solve_seconds": 303.0438749999994,
+  "model_load_seconds": 0.10374899999806075,
+  "time_limit": 300.0,
+  "warm_start": "regionB_pb_a00_s1",
+  "tag": "regionB_pb_a00_s1_pbpolish_pb00",
+  "solver_options": "mip:bestbound=1 mipgap=0.0001 outlev=1 timelim=300.0 mip:start=1"
+}

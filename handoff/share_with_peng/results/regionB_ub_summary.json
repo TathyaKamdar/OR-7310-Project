@@ -1,0 +1,33 @@
+{
+  "status": "heuristic",
+  "objective_million_EUR": 260.0143474604988,
+  "best_bound": 228.944031,
+  "relative_gap": 0.11949462313889812,
+  "energy_GWh": 301.035266,
+  "quota_GWh": 300.0,
+  "selected_vertices": 63,
+  "selected_edges": 62,
+  "selected_turbines": 46,
+  "is_tree": true,
+  "all_fixed_selected": true,
+  "independently_validated": true,
+  "solve_seconds": 305.37,
+  "model_load_seconds": 17.4899,
+  "time_limit": 300.0,
+  "threads": null,
+  "solver_options": "n/a (heuristic)",
+  "method": "grasp",
+  "seed": 1,
+  "budget_seconds": 300.0,
+  "search_seconds": 300.13,
+  "polish_seconds": 5.24,
+  "junctions_used": 9,
+  "bound_source": "Peng LB3: Peng's lower bound LB3 with MST coefficient kappa = 33/65, written beta = 66/130 in his weighted summary (the same value; the coefficient is named alpha in his lower_bounds.py and renamed here so it cannot clash with the Part B alpha), machine M2",
+  "machine": {
+    "cpu": "12th Gen Intel(R) Core(TM) i5-1235U (10 cores / 12 logical)",
+    "ram": "7.7 GB",
+    "os": "Windows 11 10.0.26300",
+    "python": "3.13.7",
+    "gurobi": "13.0.3 (used for our AMPL runs; the plans shipped here are heuristic and use no solver)"
+  }
+}

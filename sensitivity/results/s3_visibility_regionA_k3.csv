@@ -1,0 +1,2 @@
+region,k,alpha_chosen,seed,budget_s,budget_cost,cost_million_EUR,L_k,L_true,turbines,junctions,avg_site_scenicness,total_site_scenicness,cable_km,avg_cable_scenicness_per_cable,avg_cable_scenicness_per_km,jaccard_vs_k1,n_plans_scanned,n_within_budget,check,full_data_check,machine,turbine_ids
+regionA,3.0,0.8,1,20.0,57.147174,55.348949,244.988609,126.988609,9,0,6.555556,59.0,10.2477,6.180783,6.634551,,11,3,PASS,PASS,M1,123 125 126 127 129 130 136 139 143

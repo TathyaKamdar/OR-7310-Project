@@ -1,0 +1,14 @@
+﻿job,region,what,seed,time_limit,outcome,log
+a_bench,both,suite overnight,,,OK,bench_log.txt
+b_partb,regionA,all alphas,1,2,3,60,OK,partb_log.txt
+b_partb,regionB,all alphas,1,2,3,300,OK,partb_log.txt
+c_partb_ampl,regionA,5 alphas,,300,OK,partb_ampl_log.txt
+d_cable_polish,regionA,regionA_grasp_s1,,600,OK,cable_polish_log.txt
+d_cable_polish,regionB,regionB_nn_ls,,600,OK,cable_polish_log.txt
+e_partb_polish,regionB,alpha=0 regionB_pb_a00_s1,,300,OK,partb_polish_log.txt
+e_partb_polish,regionB,alpha=0.25 regionB_pb_a025_s1,,300,OK,partb_polish_log.txt
+e_partb_polish,regionB,alpha=0.5 regionB_pb_a05_s1,,300,OK,partb_polish_log.txt
+e_partb_polish,regionB,alpha=0.75 regionB_pb_a075_s1,,300,OK,partb_polish_log.txt
+e_partb_polish,regionB,alpha=1 regionB_pb_a10_s1,,300,OK,partb_polish_log.txt
+f_baseline3600,regionA,proof attempt,,3600,OK,regionA_3600_log.txt
+g_retry_worse,regionA,tabu,11,60,OK,retry_log.txt

@@ -1,0 +1,9 @@
+job,what,outcome,started,finished,log
+s2_base,"fragility,  base plans",OK,14:00:02,14:00:19,s2.txt
+s1_regionA,"quota sweep,  3 seeds x 60s",OK,14:00:19,14:27:36,s1_regionA.txt
+s1_regionB,"quota sweep,  1 seed x 120s + nn_ls",OK,14:39:25,15:08:05,s1_regionB.txt
+s3_regionA,"visibility weight,  budget 57.147174",OK,15:08:05,15:26:53,s3_regionA.txt
+s2_full,"fragility,  base + buffer plans,  random yields",OK,15:26:54,15:27:09,s2.txt
+s2_base,"fragility,  base plans",OK,18:14:18,18:14:34,s2.txt
+s3_regionB,visibility weight - budget 270.414921,OK,18:16:39,19:17:02,s3_regionB.txt
+figures,all sensitivity figures,OK,19:17:02,19:17:11,figures.txt

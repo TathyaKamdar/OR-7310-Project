@@ -1,0 +1,23 @@
+﻿[14:39:25] START s1_regionB : python -X utf8 -u s1_quota.py --region regionB --seeds 1 --seconds 120 --nnls
+S1 regionB | seeds [1] | 120s each | machine M1 (12th Gen Intel(R) Core(TM) i5-1235U (12 logical), 7.7 GB, Windows 11, Python 3.13.7)
+  m=0.85  grasp  seed=1   cost  215.324475  38 turbines  E  256.217 (+0.48%)  LB 168.1541  gap 21.91%  PASS/PASS
+  m=0.85  nn_ls  seed=    cost  221.507916  39 turbines  E  257.368 (+0.93%)  LB 168.1541  gap 24.09%  PASS/PASS
+  m=0.9   grasp  seed=1   cost  231.798504  41 turbines  E  270.024 (+0.01%)  LB 177.7370  gap 23.32%  PASS/PASS
+  m=0.9   nn_ls  seed=    cost  233.102272  41 turbines  E  270.236 (+0.09%)  LB 177.7370  gap 23.75%  PASS/PASS
+  m=0.95  grasp  seed=1   cost  244.703248  43 turbines  E  285.535 (+0.19%)  LB 191.1433  gap 21.89%  PASS/PASS
+  m=0.95  nn_ls  seed=    cost  248.703372  44 turbines  E  287.528 (+0.89%)  LB 191.1433  gap 23.14%  PASS/PASS
+  m=1     grasp  seed=1   cost  260.014347  46 turbines  E  301.035 (+0.35%)  LB 200.8204  gap 22.77%  PASS/PASS
+  m=1     nn_ls  seed=    cost  260.014347  46 turbines  E  301.035 (+0.35%)  LB 200.8204  gap 22.77%  PASS/PASS
+  m=1.01  grasp  seed=1   cost  262.951636  46 turbines  E  303.316 (+0.10%)  LB 205.0210  gap 22.03%  PASS/PASS
+  m=1.01  nn_ls  seed=    cost  265.098680  47 turbines  E  303.778 (+0.26%)  LB 205.0210  gap 22.66%  PASS/PASS
+  m=1.03  grasp  seed=1   cost  269.547269  47 turbines  E  309.052 (+0.02%)  LB 209.6527  gap 22.22%  PASS/PASS
+  m=1.03  nn_ls  seed=    cost  270.988142  48 turbines  E  310.502 (+0.49%)  LB 209.6527  gap 22.63%  PASS/PASS
+  m=1.05  grasp  seed=1   cost  276.237276  48 turbines  E  315.219 (+0.07%)  LB 214.2672  gap 22.43%  PASS/PASS
+  m=1.05  nn_ls  seed=    cost  278.385610  49 turbines  E  317.003 (+0.64%)  LB 214.2672  gap 23.03%  PASS/PASS
+  m=1.1   grasp  seed=1   cost  292.391407  51 turbines  E  330.252 (+0.08%)  LB 227.8525  gap 22.07%  PASS/PASS
+  m=1.1   nn_ls  seed=    cost  293.763932  51 turbines  E  331.339 (+0.41%)  LB 227.8525  gap 22.44%  PASS/PASS
+  m=1.2   grasp  seed=1   cost  323.621305  56 turbines  E  360.507 (+0.14%)  LB 251.4948  gap 22.29%  PASS/PASS
+  m=1.2   nn_ls  seed=    cost  326.833141  57 turbines  E  360.467 (+0.13%)  LB 251.4948  gap 23.05%  PASS/PASS
+  wrote results\s1_quota_regionB.csv (18 rows)
+  SANITY m=1.00: 260.014347 vs expected 260.014347 -> MATCH
+[15:08:05] OK s1_regionB

@@ -1,0 +1,20 @@
+{
+  "case": "regionA",
+  "alpha": 0.0,
+  "status": "solved",
+  "objective": 112.21436378927696,
+  "C": 59.95683774143573,
+  "L": 112.21436378927696,
+  "small_model_bound": 112.2143637892769,
+  "small_model_gap": 5.065609868586172e-16,
+  "energy_GWh": 70.41206629862869,
+  "turbines": 9,
+  "points": 13,
+  "cables": 12,
+  "solve_seconds": 105.63771949999864,
+  "model_load_seconds": 0.016245300001173746,
+  "time_limit": 300.0,
+  "warm_start": "",
+  "tag": "regionA_pb00",
+  "solver_options": "mip:bestbound=1 mipgap=0.0001 outlev=1 timelim=300.0 mip:start=1"
+}

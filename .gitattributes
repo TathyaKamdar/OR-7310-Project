@@ -1,0 +1,3 @@
+# Store every file exactly as it is on disk: no CRLF rewriting.
+# The .dat instances and the LF-ending scripts must survive a clone byte-for-byte.
+* -text

@@ -1,0 +1,45 @@
+# --- solver licences: never commit these -------------------------------------
+*.lic
+ampl.lic
+gurobi.lic
+**/ampl.lic
+**/gurobi.lic
+ampl_license*
+gurobi_license*
+
+# --- solver scratch files ----------------------------------------------------
+*.nl
+*.sol
+*.mps
+*.lp
+*.rlp
+ampl.*
+gurobi.log
+
+# --- Peng's source, held out until he agrees to share it ---------------------
+# His *results* are committed under lower_bounds/results/ with his agreement.
+# lower_bounds/code/lower_bounds.py is kept on disk because
+# lb4_steiner_ratio.py imports read_instance and lb3_bound from it, but it is
+# his work and is not ours to publish. Delete these two lines once he says yes.
+lower_bounds/code/lower_bounds.py
+lower_bounds/code/main.ipynb
+
+# --- python / jupyter --------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.bak
+
+# --- archives ----------------------------------------------------------------
+*.zip
+
+# --- editors / os ------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# AI use log: kept local, deliberately not published
+docs/LLM_use_log.md

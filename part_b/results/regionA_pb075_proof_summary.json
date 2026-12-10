@@ -1,0 +1,23 @@
+{
+  "case": "regionA",
+  "alpha": 0.75,
+  "status": "solved",
+  "objective": 71.50123020391106,
+  "C": 57.137886617029906,
+  "L": 114.59126096455455,
+  "best_bound": 71.50123020391106,
+  "gap": 0.0,
+  "energy_GWh": 71.77396599999999,
+  "turbines": 10,
+  "points": 13,
+  "cables": 12,
+  "branching_nodes": 47971,
+  "solve_seconds": 726.8532690000011,
+  "model_load_seconds": 0.0455934999999954,
+  "time_limit": 2700.0,
+  "warm_start": "regionA_pb075",
+  "tag": "regionA_pb075_proof",
+  "machine": "M1",
+  "solver_options": "mip:bestbound=1 mipgap=0 outlev=1 timelim=2700.0 mip:start=1",
+  "solve_message": "Gurobi 13.0.3: optimal solution; objective 71.5012302\n5.52625e+06 simplex iterations\n47971 branching nodes\n"
+}

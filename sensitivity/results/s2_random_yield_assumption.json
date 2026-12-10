@@ -1,0 +1,11 @@
+{
+  "model": "each turbine's energy is multiplied by an independent Normal(1, sigma) factor; factors are independent across turbines and the distribution is not truncated, so a factor can exceed 1 or fall below 0",
+  "sigmas": [
+    0.03,
+    0.05
+  ],
+  "samples": 10000,
+  "seed": 20261207,
+  "caveat": "independence across turbines is an assumption, not a property of the data; correlated wind years would give a wider spread and lower probabilities",
+  "machine": "M1 (12th Gen Intel(R) Core(TM) i5-1235U (12 logical), 7.7 GB, Windows 11, Python 3.13.7)"
+}

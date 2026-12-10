@@ -1,0 +1,2 @@
+case,alpha,status,objective,C,L,small_model_bound,small_model_gap,energy_GWh,turbines,points,cables,solve_seconds,time_limit,warm_start,tag
+regionA,1.0,limit,95.8388063842934,95.83880638429343,336.9726534430988,0.0,1.0,70.3956,9,12,11,30.892883299999994,30.0,,regionA_pb10

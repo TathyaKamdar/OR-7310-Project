@@ -1,0 +1,289 @@
+Python kernel: <home>\AppData\Local\Programs\Python\Python313\python.exe
+AMPL data: <project>\datasets\regionB_k10\regionB_k10.dat
+Solver options: mip:bestbound=1 mipgap=0.0001 outlev=1 timelim=300
+Vertices: 1639
+Undirected edges: 8661
+Model/data loading seconds: 0.85
+Gurobi 13.0.3:   mip:bestbound = 1
+
+  mip:gap = 0.0001
+
+Set parameter LogToConsole to value 1
+
+  tech:outlev = 1
+
+Set parameter TimeLimit to value 300
+
+  lim:time = 300
+
+
+
+AMPL MP initial flat model has 27614 variables (0 integer, 10292 binary);
+
+Objectives: 1 linear; 
+
+Constraints:  27544 linear;
+
+
+
+AMPL MP final model has 27614 variables (0 integer, 10292 binary);
+
+Objectives: 1 linear; 
+
+Constraints:  27544 linear;
+
+
+
+
+
+Set parameter InfUnbdInfo to value 1
+
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26300.2))
+
+
+
+CPU model: 12th Gen Intel(R) Core(TM) i5-1235U, instruction set [SSE2|AVX|AVX2]
+
+Thread count: 10 physical cores, 12 logical processors, using up to 12 threads
+
+
+
+Non-default parameters:
+
+TimeLimit  300
+
+InfUnbdInfo  1
+
+
+
+Optimize a model with 27544 rows, 27614 columns and 108730 nonzeros (Min)
+
+Model fingerprint: 0x35ee5367
+
+Model has 8698 linear objective coefficients
+
+Variable types: 17322 continuous, 10292 integer (0 binary)
+
+Coefficient statistics:
+
+  Matrix range     [1e+00, 2e+03]
+
+  Objective range  [3e-02, 4e+00]
+
+  Bounds range     [1e+00, 1e+00]
+
+  RHS range        [1e+00, 3e+02]
+
+
+
+Presolve time: 0.22s
+
+Presolved: 27544 rows, 27614 columns, 108730 nonzeros
+
+Variable types: 17322 continuous, 10292 integer (10292 binary)
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+
+Showing primal log only...
+
+
+
+
+
+Root simplex log...
+
+
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+
+   26900    2.0709793e+02   0.000000e+00   1.449445e+04      5s
+
+   54856    2.0698588e+02   4.688971e+01   0.000000e+00     10s
+
+   65595    2.0699679e+02   8.694565e+01   0.000000e+00     15s
+
+   73401    2.0701005e+02   6.226831e+01   0.000000e+00     20s
+
+   76781    2.0701764e+02   2.161835e+02   0.000000e+00     25s
+
+   79521    2.0702120e+02   2.935717e+02   0.000000e+00     30s
+
+   81981    2.0702302e+02   1.102661e+02   0.000000e+00     35s
+
+   84751    2.0702384e+02   3.938760e+01   0.000000e+00     40s
+
+   87811    2.0702260e+02   0.000000e+00   8.114102e+01     45s
+
+   88975    2.0702261e+02   0.000000e+00   0.000000e+00     46s
+
+Concurrent spin time: 2.76s
+
+
+
+Solved with primal simplex
+
+
+
+Root relaxation: objective 2.070226e+02, 88975 iterations, 48.80 seconds (29.38 work units)
+
+
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+
+
+     0     0  207.02261    0 2118          -  207.02261      -     -   49s
+
+H    0     0                     361.0022234  207.02261  42.7%     -   52s
+
+     0     0  213.49087    0 1747  361.00222  213.49087  40.9%     -   84s
+
+H    0     0                     356.5248702  213.49087  40.1%     -   86s
+
+H    0     0                     355.6955110  213.49087  40.0%     -   87s
+
+H    0     0                     324.1747452  213.49087  34.1%     -   96s
+
+H    0     0                     323.7122143  213.49087  34.0%     -   98s
+
+H    0     0                     294.8871090  213.49087  27.6%     -   98s
+
+H    0     0                     293.7779358  213.49087  27.3%     -   99s
+
+H    0     0                     293.6293085  213.49087  27.3%     -  100s
+
+H    0     0                     293.5631942  213.49087  27.3%     -  101s
+
+H    0     0                     293.4634633  213.49087  27.3%     -  103s
+
+H    0     0                     292.9852215  213.49087  27.1%     -  103s
+
+H    0     0                     292.6965010  213.49087  27.1%     -  103s
+
+     0     0  217.35190    0 1607  292.69650  217.35190  25.7%     -  149s
+
+     0     0  217.35190    0 1611  292.69650  217.35190  25.7%     -  150s
+
+     0     0  217.35190    0 1617  292.69650  217.35190  25.7%     -  150s
+
+     0     0  217.35190    0 1617  292.69650  217.35190  25.7%     -  151s
+
+     0     0  217.35190    0 1296  292.69650  217.35190  25.7%     -  194s
+
+H    0     0                     290.7978086  217.35190  25.3%     -  195s
+
+H    0     0                     290.0377221  217.35190  25.1%     -  196s
+
+H    0     0                     289.7703874  217.35190  25.0%     -  197s
+
+H    0     0                     289.3894438  217.35190  24.9%     -  199s
+
+H    0     0                     288.6779321  217.35190  24.7%     -  199s
+
+H    0     0                     288.1703312  217.35190  24.6%     -  199s
+
+H    0     0                     287.8202606  217.35190  24.5%     -  202s
+
+     0     0  217.61802    0 1111  287.82026  217.61802  24.4%     -  259s
+
+     0     0  217.88488    0 1067  287.82026  217.88488  24.3%     -  264s
+
+     0     0  218.07093    0  976  287.82026  218.07093  24.2%     -  267s
+
+     0     0  218.09571    0  950  287.82026  218.09571  24.2%     -  268s
+
+     0     0  218.12439    0  953  287.82026  218.12439  24.2%     -  268s
+
+     0     0  218.13627    0 1004  287.82026  218.13627  24.2%     -  269s
+
+     0     0  218.13627    0 1004  287.82026  218.13627  24.2%     -  269s
+
+     0     0  219.02002    0  974  287.82026  219.02002  23.9%     -  295s
+
+     0     0          -    0       287.82026  219.02004  23.9%     -  300s
+
+
+
+Cutting planes:
+
+  Gomory: 1
+
+  Cover: 72
+
+  MIR: 34
+
+  StrongCG: 1
+
+  Flow cover: 151
+
+  Zero half: 20
+
+  Network: 31
+
+  RLT: 59
+
+
+
+Explored 1 nodes (137987 simplex iterations) in 300.38 seconds (92.90 work units)
+
+Thread count was 12 (of 12 available processors)
+
+
+
+Solution count 10: 287.82 288.17 288.678 ... 293.463
+
+
+
+Time limit reached
+
+Best objective 2.878202605772e+02, best bound 2.190200427367e+02, gap 23.9039%
+
+Gurobi 13.0.3: time limit, feasible solution; objective 287.8202606
+137987 simplex iterations
+1 branching node
+absmipgap=68.8002, relmipgap=0.239039
+
+suffix bestbound OUT;
+Status: limit
+Message: Gurobi 13.0.3: time limit, feasible solution; objective 287.8202606
+137987 simplex iterations
+1 branching node
+absmipgap=68.8002, relmipgap=0.239039
+
+Solve seconds: 301.14
+status                                                                 limit
+objective_million_EUR                                             287.820261
+best_bound                                                        219.020043
+relative_gap                                                        0.239039
+energy_GWh                                                         300.60772
+quota_GWh                                                                300
+selected_vertices                                                        109
+selected_edges                                                           108
+selected_turbines                                                         46
+is_tree                                                                 True
+all_fixed_selected                                                      True
+independently_validated                                                 True
+solve_seconds                                                      301.14216
+model_load_seconds                                                  0.853542
+time_limit                                                               300
+threads                                                                 None
+solver_options             mip:bestbound=1 mipgap=0.0001 outlev=1 timelim...
+dtype: object
+     u     v  cost_million_EUR
+0   23   393          1.300416
+1   68  1621          1.243870
+2  146  1564          0.650219
+3  182  1625          0.564709
+4  182  1629          0.558367
+5  198    23          0.919464
+6  240   242          0.650263
+7  240   274          0.650264
+8  242   611          0.919459
+9  264  1601          0.898384
+Traceback (most recent call last):
+  File "<project>\run_model.py", line 90, in <module>
+    assert landscape_file.is_file(), f"Missing supplied file: {landscape_file}"
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+AssertionError: Missing supplied file: <project>\datasets\regionB_k10\regionB_k10_landscape.dat

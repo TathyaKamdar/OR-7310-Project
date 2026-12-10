@@ -1,0 +1,11 @@
+region,alpha,upper_bound,cost_C,impact_L,official_lower_bound,official_bound_source,official_status,gap_pct,crosscheck_knapsack,crosscheck_matches_peng_LB2
+regionA,0,112.214367,59.956840,112.214367,112.214364,"AMPL quota_steiner_partB.mod on the FULL regionA graph, 300 s, machine M1",proven,0.00,80.359600,
+regionA,0.25,99.149985,59.956840,112.214367,99.149985,"AMPL quota_steiner_partB.mod on the FULL regionA graph, 300 s, machine M1",proven,0.00,70.333500,
+regionA,0.5,85.830943,57.767154,113.894732,85.830924,"AMPL quota_steiner_partB.mod on the FULL regionA graph, 300 s, machine M1",proven,0.00,60.307400,
+regionA,0.75,71.501230,57.137887,114.591261,69.237205,"AMPL quota_steiner_partB.mod on the FULL regionA graph, 300 s, machine M1",bound,3.17,50.281200,
+regionA,1,54.949206,54.949206,132.254229,52.131173,"AMPL quota_steiner_partB.mod on the FULL regionA graph, 300 s, machine M1",bound,5.13,39.815600,
+regionB,0,690.286460,275.459275,690.286460,524.787371,"Peng LB3, beta = 66/130, FULL instance, machine M2",bound,23.98,398.352700,yes
+regionB,0.25,585.039489,263.259136,692.299606,451.638080,"Peng LB3, beta = 66/130, FULL instance, machine M2",bound,22.80,350.057300,yes
+regionB,0.5,477.768588,263.188361,692.348815,378.488429,"Peng LB3, beta = 66/130, FULL instance, machine M2",bound,20.78,300.649700,yes
+regionB,0.75,369.885645,260.274095,698.720297,305.259784,"Peng LB3, beta = 66/130, FULL instance, machine M2",bound,17.47,250.790100,yes
+regionB,1,260.014347,260.014347,699.033766,228.944031,"Peng LB3, beta = 66/130, FULL instance, machine M2",bound,11.95,200.820400,yes

@@ -1,0 +1,54 @@
+﻿[15:27:09] START s3_regionB : python -X utf8 -u s3_visibility.py --region regionB --budget 270.414921 --seconds 60 --alphas 0,0.2,0.4,0.6,0.8,1
+S3 regionB | budget C <= 270.414921 | k [0.5, 1.0, 2.0, 3.0, 5.0] | alphas [0.0, 0.2, 0.4, 0.6, 0.8, 1.0] | 60s each | seed 1 | machine M1 (12th Gen Intel(R) Core(TM) i5-1235U (12 logical), 7.7 GB, Windows 11, Python 3.13.7)
+  landscape: 1,342,341 h entries, 65 scenic turbines
+    k=0.5  alpha=0    C  275.459275 L_k  510.786460 L  690.286460 OVER budget
+    k=0.5  alpha=0.2  C  272.778454 L_k  510.945839 L  690.445839 OVER budget
+    k=0.5  alpha=0.4  C  263.046794 L_k  514.367284 L  692.867284 in budget
+    k=0.5  alpha=0.6  C  260.375130 L_k  520.095890 L  698.595890 in budget
+    k=0.5  alpha=0.8  C  260.274095 L_k  520.220297 L  698.720297 in budget
+    k=0.5  alpha=1    C  260.014347 L_k  520.033766 L  699.033766 in budget
+  wrote results\s3_alpha_scan_regionB_k0p5.csv (6 rows)
+  wrote results\s3_visibility_regionB_k0p5.csv (1 rows)
+    k=1    alpha=0    C  275.459275 L_k  690.286460 L  690.286460 OVER budget
+    k=1    alpha=0.2  C  272.778454 L_k  690.445839 L  690.445839 OVER budget
+    k=1    alpha=0.4  C  263.256476 L_k  692.300860 L  692.300860 in budget
+    k=1    alpha=0.6  C  260.556445 L_k  697.184641 L  697.184641 in budget
+    k=1    alpha=0.8  C  260.274095 L_k  698.720297 L  698.720297 in budget
+    k=1    alpha=1    C  260.014347 L_k  699.033766 L  699.033766 in budget
+  wrote results\s3_alpha_scan_regionB_k1.csv (6 rows)
+  wrote results\s3_visibility_regionB_k1.csv (1 rows)
+    k=2    alpha=0    C  267.414633 L_k 1046.620957 L  693.620957 in budget
+    k=2    alpha=0.2  C  265.379605 L_k 1043.999470 L  692.999470 in budget
+[18:16:39] START s3_regionB : python -X utf8 -u s3_visibility.py --region regionB --budget 270.414921 --seconds 60 --alphas 0,0.2,0.4,0.6,0.8,1 --resume
+S3 regionB | budget C <= 270.414921 | k [0.5, 1.0, 2.0, 3.0, 5.0] | alphas [0.0, 0.2, 0.4, 0.6, 0.8, 1.0] | 60s each | seed 1 | machine M1 (12th Gen Intel(R) Core(TM) i5-1235U (12 logical), 7.7 GB, Windows 11, Python 3.13.7)
+  k=0.5 already done, skipping
+  k=1 already done, skipping
+  landscape: 1,342,341 h entries, 65 scenic turbines
+    k=2    alpha=0    C  267.414633 L_k 1046.620957 L  693.620957 in budget
+    k=2    alpha=0.2  C  265.379605 L_k 1043.999470 L  692.999470 in budget
+    k=2    alpha=0.4  C  264.980582 L_k 1044.322386 L  692.322386 in budget
+    k=2    alpha=0.6  C  262.280551 L_k 1049.206166 L  697.206166 in budget
+    k=2    alpha=0.8  C  260.455410 L_k 1053.309048 L  697.309048 in budget
+    k=2    alpha=1    C  260.014347 L_k 1057.033766 L  699.033766 in budget
+  wrote results\s3_alpha_scan_regionB_k2.csv (6 rows)
+  wrote results\s3_visibility_regionB_k2.csv (1 rows)
+    k=3    alpha=0    C  275.433304 L_k 1392.089495 L  704.089495 OVER budget
+    k=3    alpha=0.2  C  270.157777 L_k 1394.316320 L  694.316320 in budget
+    k=3    alpha=0.4  C  265.376945 L_k 1395.000724 L  693.000724 in budget
+    k=3    alpha=0.6  C  262.676914 L_k 1399.884504 L  697.884504 in budget
+    k=3    alpha=0.8  C  260.455410 L_k 1409.309048 L  697.309048 in budget
+    k=3    alpha=1    C  260.030698 L_k 1415.726549 L  699.726549 in budget
+  wrote results\s3_alpha_scan_regionB_k3.csv (6 rows)
+  wrote results\s3_visibility_regionB_k3.csv (1 rows)
+    k=5    alpha=0    C  273.327142 L_k 2066.108964 L  702.108964 OVER budget
+    k=5    alpha=0.2  C  277.399254 L_k 2073.132392 L  709.132392 OVER budget
+    k=5    alpha=0.4  C  277.423428 L_k 2073.248732 L  709.248732 OVER budget
+    k=5    alpha=0.6  C  272.547360 L_k 2087.224574 L  699.224574 OVER budget
+    k=5    alpha=0.8  C  263.862260 L_k 2088.494029 L  700.494029 in budget
+    k=5    alpha=1    C  260.030698 L_k 2131.726549 L  699.726549 in budget
+  wrote results\s3_alpha_scan_regionB_k5.csv (6 rows)
+  wrote results\s3_visibility_regionB_k5.csv (1 rows)
+  wrote results\s3_visibility_regionB.csv (5 rows)
+  wrote results\s3_alpha_scan_regionB.csv (30 rows)
+  SANITY k=1: C 263.256476, L 692.300860 (known knee plan C 57.137887, L 114.591261)
+[19:17:02] OK s3_regionB

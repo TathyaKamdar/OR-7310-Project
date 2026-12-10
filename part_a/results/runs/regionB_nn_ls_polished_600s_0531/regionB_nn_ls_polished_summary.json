@@ -1,0 +1,22 @@
+{
+  "status": "limit",
+  "objective_million_EUR": 260.0143474604988,
+  "best_bound": 224.0509744269629,
+  "relative_gap": 0.1383130330490683,
+  "energy_GWh": 301.035266,
+  "quota_GWh": 300,
+  "selected_vertices": 63,
+  "selected_edges": 62,
+  "selected_turbines": 46,
+  "is_tree": true,
+  "all_fixed_selected": true,
+  "independently_validated": true,
+  "source_plan": "regionB_nn_ls",
+  "warm_start_objective": 260.0143474604988,
+  "improvement": 0.0,
+  "solve_seconds": 603.2630809000002,
+  "model_load_seconds": 0.05335250000280212,
+  "time_limit": 600.0,
+  "solver_options": "mip:bestbound=1 mipgap=0.0001 outlev=1 timelim=600.0 mip:start=1",
+  "bound_valid_for": "restricted graph"
+}
